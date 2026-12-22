@@ -1,0 +1,150 @@
+{
+ "postgresql": {
+  "carga_s": 1.33,
+  "q": {
+   "1a listado (5 primeras)": {
+    "ms_mediana": 289.9,
+    "ms_min": 269.9,
+    "ms_max": 325.4,
+    "resultado": [
+     [
+      "Cliente 15",
+      "2",
+      "2026-11-22",
+      "36"
+     ],
+     [
+      "Cliente 22",
+      "3",
+      "2026-11-23",
+      "49"
+     ],
+     [
+      "Cliente 29",
+      "4",
+      "2026-11-24",
+      "62"
+     ],
+     [
+      "Cliente 36",
+      "5",
+      "2026-11-25",
+      "75"
+     ],
+     [
+      "Cliente 43",
+      "6",
+      "2026-11-26",
+      "88"
+     ]
+    ]
+   },
+   "1b agregado": {
+    "ms_mediana": 782.9,
+    "ms_min": 562.6,
+    "ms_max": 921.1,
+    "resultado": [
+     [
+      "775000",
+      "69750",
+      "391026600"
+     ]
+    ]
+   },
+   "2a UNION": {
+    "ms_mediana": 113.1,
+    "ms_min": 112.0,
+    "ms_max": 114.5,
+    "resultado": [
+     [
+      "100000"
+     ]
+    ]
+   },
+   "2b UNION ALL": {
+    "ms_mediana": 13.7,
+    "ms_min": 13.5,
+    "ms_max": 13.9,
+    "resultado": [
+     [
+      "120000"
+     ]
+    ]
+   }
+  }
+ },
+ "mysql": {
+  "carga_s": 3.87,
+  "q": {
+   "1a listado (5 primeras)": {
+    "ms_mediana": 663.6,
+    "ms_min": 655.8,
+    "ms_max": 814.8,
+    "resultado": [
+     [
+      "Cliente 15",
+      "2",
+      "2026-11-22",
+      "36"
+     ],
+     [
+      "Cliente 22",
+      "3",
+      "2026-11-23",
+      "49"
+     ],
+     [
+      "Cliente 29",
+      "4",
+      "2026-11-24",
+      "62"
+     ],
+     [
+      "Cliente 36",
+      "5",
+      "2026-11-25",
+      "75"
+     ],
+     [
+      "Cliente 43",
+      "6",
+      "2026-11-26",
+      "88"
+     ]
+    ]
+   },
+   "1b agregado": {
+    "ms_mediana": 1489.4,
+    "ms_min": 1340.9,
+    "ms_max": 1910.0,
+    "resultado": [
+     [
+      "775000",
+      "69750",
+      "391026600"
+     ]
+    ]
+   },
+   "2a UNION": {
+    "ms_mediana": 106.8,
+    "ms_min": 95.9,
+    "ms_max": 132.6,
+    "resultado": [
+     [
+      "100000"
+     ]
+    ]
+   },
+   "2b UNION ALL": {
+    "ms_mediana": 44.9,
+    "ms_min": 44.0,
+    "ms_max": 47.2,
+    "resultado": [
+     [
+      "120000"
+     ]
+    ]
+   }
+  }
+ }
+}
